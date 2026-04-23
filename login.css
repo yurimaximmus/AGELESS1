@@ -1,0 +1,97 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(to bottom, #FFFFFF, #F8FAFC);
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #2F3E5C;
+}
+
+.container {
+  text-align: center;
+  max-width: 420px;
+  padding: 40px 25px;
+  width: 100%;
+}
+
+.titulo {
+  font-size: 28px;
+  font-weight: bold;
+  color: #2F3E5C;
+  margin-bottom: 8px;
+}
+
+.subtitulo {
+  font-size: 18px;
+  color: #6B7A99;
+  margin-bottom: 40px;
+}
+
+.form-container {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+input {
+  padding: 14px 16px;
+  font-size: 15px;
+  border: 2px solid #D6DEEB;
+  border-radius: 12px;
+  background-color: white;
+  outline: none;
+  transition: border 0.3s;
+}
+
+input:focus {
+  border-color: #5B7DB1;
+}
+
+.btn {
+  height: 52px;
+  font-size: 16px;
+  font-weight: 500;
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.primary {
+  background-color: #5B7DB1;
+  color: white;
+}
+
+.primary:hover {
+  background-color: #4A6AA0;
+}
+
+.success {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.success:hover {
+  background-color: #45A049;
+}
+
+.secondary {
+  background-color: #E5E7EB;
+  color: #2F3E5C;
+}
+
+.secondary:hover {
+  background-color: #D1D9E6;
+}
